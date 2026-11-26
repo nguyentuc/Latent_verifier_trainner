@@ -1,0 +1,8 @@
+torch>=2.1
+transformers>=4.43
+numpy
+scipy
+scikit-learn
+math-verify[antlr4_13_2]>=0.5   # grading final answers (step 1)
+sentencepiece                   # Math-Shepherd tokenizer (step 3)
+protobuf

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "latent-verifier-trainner"
+version = "0.1.0"
+description = "Extract, label, train and evaluate latent verifiers for LLM reasoning"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Tuc Nguyen" }, { name = "Thai Le" }]
+dependencies = ["torch>=2.1", "transformers>=4.43", "numpy", "scipy", "scikit-learn"]
+
+[project.optional-dependencies]
+pipeline = ["math-verify[antlr4_13_2]>=0.5", "sentencepiece", "protobuf"]
+vllm = ["vllm"]
+test = ["pytest>=7"]
+
+[project.urls]
+Source = "https://github.com/nguyentuc/Latent_verifier_trainner"
+
+[tool.setuptools]
+packages = ["latent_verifier"]
